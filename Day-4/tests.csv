@@ -1,0 +1,21 @@
+question,must_include
+What is the price of a notebook?,Rs 50
+What is the price of a pen?,Rs 10
+What is the price of a pencil?,Rs 5
+What time does the shop open?,9 AM
+What time does the shop close?,8 PM
+Is the shop open on Sunday?,closed
+Can customers place bulk orders?,bulk orders
+What is the minimum order quantity?,one
+Can I pay through UPI?,UPI
+Can I return a damaged product?,7 days
+Can I return a used product?,cannot be returned
+Can I get a bulk discount?,owner approval
+Do you provide home delivery?,not available
+Can I collect my order from the shop?,collect
+Should product availability be checked before ordering?,availability
+Where are orders recorded?,Google Sheets
+Who should I contact for unlisted products?,owner
+Are prices fixed permanently?,subject to change
+Should I confirm my order before saving?,confirm
+Do you sell school bags?,owner
